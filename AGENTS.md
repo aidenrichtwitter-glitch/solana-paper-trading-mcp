@@ -16,7 +16,6 @@ Instructions for AI coding agents and AI assistants working with this repository
 
 - The live server lists **52 tools**. `tools/list` works without a key.
 - Only **3 tools are keyless**: `opengrid_start_here`, `agent_search`, `agent_signup_challenge`. The other 49 require an `X-API-Key` header.
-- Never describe the server as "52 keyless" or "40 keyless".
 - Live trading is non-custodial: private keys stay in the user's own **AWS Policy Signer**. Always use the name "AWS Policy Signer".
 - Paper leverage is a free paper system reverse-engineered from Jupiter Perps on Solana devnet, with a daily faucet of up to 10,000 test USDC or 100 test SOL.
 - Do not invent performance, profit, APY, audit, or partnership claims. Paper results do not predict live results.
