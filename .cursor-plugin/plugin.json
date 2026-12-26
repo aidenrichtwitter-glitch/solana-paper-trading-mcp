@@ -1,0 +1,8 @@
+{
+  "name": "opengrid",
+  "description": "Non-custodial Solana grid trading, free paper trading, devnet paper leverage, and volume bot MCP server.",
+  "logo": "https://docs.opengrid.us/opengrid-logo-400.png",
+  "homepage": "https://opengrid.us/mcp-server",
+  "repository": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+  "mcpServers": ".mcp.json"
+}
