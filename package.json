@@ -1,0 +1,31 @@
+{
+  "name": "solana-paper-trading-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free Solana paper trading for AI agents: paper grid bot + Jupiter Perps devnet paper leverage (up to 500x) through the hosted OpenGrid MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "discover": "npm run build --silent && node dist/examples/ts/01-keyless-discovery.js",
+    "signup": "npm run build --silent && node dist/examples/ts/02-agent-signup.js",
+    "paper-grid": "npm run build --silent && node dist/examples/ts/03-paper-grid.js",
+    "paper-leverage": "npm run build --silent && node dist/examples/ts/04-paper-leverage.js",
+    "volume-status": "npm run build --silent && node dist/examples/ts/05-volume-bot-status.js",
+    "smoke": "node scripts/smoke.mjs",
+    "quickstart": "bash scripts/quickstart.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp.git"
+  },
+  "homepage": "https://opengrid.us/paper-trading",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}

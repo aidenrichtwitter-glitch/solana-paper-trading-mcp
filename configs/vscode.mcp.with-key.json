@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "opengrid-api-key",
+      "description": "OpenGrid Agent API key (ogk_live_...)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "opengrid": {
+      "type": "http",
+      "url": "https://mcp.opengrid.us/mcp",
+      "headers": {
+        "X-API-Key": "${input:opengrid-api-key}"
+      }
+    }
+  }
+}

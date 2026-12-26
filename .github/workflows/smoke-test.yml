@@ -1,0 +1,46 @@
+name: smoke-test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Keyless curl quickstart
+        run: bash scripts/quickstart.sh
+      - name: MCP smoke test (keyless handshake and tool discovery)
+        run: npm run smoke
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python keyless discovery
+        run: python examples/python/keyless_discovery.py
+      - name: Python signup challenge (solve only, no account created)
+        run: python examples/python/signup.py --challenge-only
+      - name: Keyed examples refuse to run without OPENGRID_API_KEY
+        run: |
+          set +e
+          node dist/examples/ts/04-paper-leverage.js; code=$?
+          set -e
+          test "$code" = "2"
