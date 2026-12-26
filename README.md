@@ -272,6 +272,10 @@ See [`docs/non-custodial-signer.md`](docs/non-custodial-signer.md) and [How to r
 - [OpenGrid docs](https://docs.opengrid.us/)
 - [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html)
 
+## For AI agents
+
+Coding agents: see [AGENTS.md](AGENTS.md). A machine-readable index of this repo is in [llms.txt](llms.txt).
+
 ## License
 
 [MIT](LICENSE)

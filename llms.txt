@@ -1,0 +1,42 @@
+# Solana Paper Trading MCP
+
+> Runnable TypeScript and Python examples that connect AI agents to the hosted OpenGrid MCP server (https://mcp.opengrid.us/mcp) for free Solana paper trading: a paper grid bot, paper grid replay, and Jupiter Perps devnet paper leverage up to 500x. No wallet or private key is needed for paper trading.
+
+Key facts:
+
+- Endpoint: `https://mcp.opengrid.us/mcp` (Streamable HTTP, no trailing slash).
+- 52 tools listed by a keyless `tools/list`. 3 tools are keyless: `opengrid_start_here`, `agent_search`, `agent_signup_challenge`. The other 49 require an `X-API-Key` header.
+- Paper leverage: SOL, ETH, BTC, long or short, up to 500x, daily faucet of up to 10,000 test USDC or 100 test SOL.
+- Live trading is non-custodial; private keys stay in the user's own AWS Policy Signer.
+
+## Start here
+
+- [README](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/README.md): quickstart, configs, examples, FAQ
+- [AGENTS.md](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/AGENTS.md): instructions for AI agents
+- [Tool table](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/docs/tools.md): all tools with keyless/keyed column
+- [Keyless curl quickstart](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/scripts/quickstart.sh): initialize, tools/list, opengrid_start_here
+
+## Client configs
+
+- [Cursor (keyless)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/cursor.mcp.json)
+- [Cursor (with key)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/cursor.mcp.with-key.json)
+- [Claude Desktop (keyless)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/claude-desktop.json)
+- [Claude Desktop (with key)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/claude-desktop.with-key.json)
+- [VS Code (keyless)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/vscode.mcp.json)
+- [VS Code (with key)](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/configs/vscode.mcp.with-key.json)
+
+## Examples
+
+- [TypeScript keyless discovery](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/examples/ts/01-keyless-discovery.ts)
+- [TypeScript paper grid](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/examples/ts/03-paper-grid.ts)
+- [TypeScript paper leverage](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/examples/ts/04-paper-leverage.ts)
+- [Python keyless discovery](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/examples/python/keyless_discovery.py)
+- [Python paper leverage](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp/blob/main/examples/python/paper_leverage.py)
+
+## Related
+
+- [OpenGrid](https://opengrid.us)
+- [OpenGrid docs](https://docs.opengrid.us/)
+- [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html)
+- [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot)
+- [jupiter-perps-paper-trading](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading)

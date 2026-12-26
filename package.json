@@ -3,6 +3,23 @@
   "version": "0.1.0",
   "private": true,
   "description": "Free Solana paper trading for AI agents: paper grid bot + Jupiter Perps devnet paper leverage (up to 500x) through the hosted OpenGrid MCP server.",
+  "keywords": [
+    "solana",
+    "paper-trading",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "grid-bot",
+    "grid-trading",
+    "jupiter",
+    "jupiter-perps",
+    "paper-leverage",
+    "ai-agents",
+    "claude",
+    "cursor",
+    "non-custodial",
+    "opengrid"
+  ],
   "type": "module",
   "license": "MIT",
   "engines": {

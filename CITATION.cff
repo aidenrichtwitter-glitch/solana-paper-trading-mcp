@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Solana Paper Trading MCP"
+type: software
+authors:
+  - name: "OpenGrid"
+    website: "https://opengrid.us"
+repository-code: "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp"
+url: "https://opengrid.us"
+abstract: "Free Solana paper trading for AI agents through the hosted OpenGrid MCP server: paper grid bot and Jupiter Perps devnet paper leverage."
+license: MIT
+keywords:
+  - "solana"
+  - "paper trading"
+  - "mcp"
+  - "grid bot"
+  - "jupiter perps"
