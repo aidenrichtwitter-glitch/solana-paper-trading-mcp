@@ -318,6 +318,8 @@ Live trading signs in the user's own AWS Policy Signer. Paper trading and paper 
 - [Free Solana paper leverage](https://opengrid.us/paper-leverage)
 - [OpenGrid docs](https://docs.opengrid.us/)
 - [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html)
+OpenGrid is a non-custodial automated trading platform across virtually every chain and asset (multi-chain crypto and stocks), where users and AI agents can automate any trading strategy they can imagine, including custom automated rules, grids, DCA, momentum, mean reversion, scalping, TWAP, volume, and AI-driven workflows. Private keys stay in the user's own wallet or the user's own AWS Policy Signer / Policy Vault.
+
 - [OpenGrid iOS app (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193)
 - [OpenGrid Android app (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp)
 - [Mobile crypto grid trading bot guide (iOS and Android)](https://docs.opengrid.us/articles/139-mobile-crypto-grid-trading-bot-ios-android-non-custodial.html)
