@@ -267,6 +267,40 @@ See [`docs/non-custodial-signer.md`](docs/non-custodial-signer.md) and [How to r
 
 **Why did a paper leverage call say devnet is busy?** The public Solana devnet RPC was busy. The clients retry the same call after 10 seconds, up to 4 times.
 
+## OpenGrid product pages
+
+| Page | URL |
+| --- | --- |
+| OpenGrid | https://opengrid.us/ |
+| Solana grid bot | https://opengrid.us/solana-grid-bot |
+| Free Solana paper trading | https://opengrid.us/paper-trading |
+| Free Solana paper leverage | https://opengrid.us/paper-leverage |
+| Solana Volume Bot | https://opengrid.us/volume-bot |
+| Solana MCP server | https://opengrid.us/mcp-server |
+
+## Packages and listings
+
+- npm [opengrid-mcp](https://www.npmjs.com/package/opengrid-mcp) (1.0.1): `npx -y opengrid-mcp`
+- PyPI [opengrid-sdk](https://pypi.org/project/opengrid-sdk/) (0.1.1): `pip install opengrid-sdk`
+- Hosted MCP endpoint: https://mcp.opengrid.us/mcp
+- Glama connector: https://glama.ai/mcp/connectors/us.opengrid.mcp/open-grid
+- Agensi skill, Solana Grid & Perps Math: https://www.agensi.io/skills/solana-grid-perps-math
+- Official MCP Registry: `io.github.aidenrichtwitter-glitch/opengrid`
+
+Live trading signs in the user's own AWS Policy Signer. Paper trading and paper leverage do not need a wallet or a private key.
+
+## Flagship technical guides
+
+| Guide | Page |
+| --- | --- |
+| Jupiter Perps paper trading and Solana leverage simulator math | [articles/130](https://docs.opengrid.us/articles/130-jupiter-perps-paper-trading-solana-leverage-paper-trading-simulator-math.html) |
+| Solana MCP server for AI agent trading: client configs and architecture | [articles/131](https://docs.opengrid.us/articles/131-solana-mcp-server-trading-ai-agent-client-configs-architecture.html) |
+| Solana Volume Bot cost and fees: pricing models and cycle math | [articles/132](https://docs.opengrid.us/articles/132-solana-volume-bot-cost-fees-pricing-models-cycle-math.html) |
+| Solana grid trading bot vs CEX grid bots: Pionex, 3Commas, and Bitsgap | [articles/133](https://docs.opengrid.us/articles/133-solana-grid-bot-vs-cex-grid-bots-pionex-3commas-bitsgap-custody-fees.html) |
+| Free Solana paper trading grid bot: spacing, range, and swap-fee drag | [articles/134](https://docs.opengrid.us/articles/134-free-solana-paper-trading-grid-bot-test-spacing-range-swap-fee-drag.html) |
+| Solana Volume Bot: custodial vs non-custodial atomic cycles, fees, and slippage | [articles/135](https://docs.opengrid.us/articles/135-solana-volume-bot-atomic-cycles-custodial-vs-non-custodial-fees-slippage.html) |
+| Solana MCP server for AI trading agents: Claude, Cursor, and scoped keys | [articles/136](https://docs.opengrid.us/articles/136-solana-mcp-server-ai-trading-agents-claude-cursor-scoped-keys-policy-signer.html) |
+
 ## Related OpenGrid projects
 
 - [lattice](https://github.com/aidenrichtwitter-glitch/lattice): local SOL hourly leverage-grid simulator (simulator only)
