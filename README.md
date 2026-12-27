@@ -277,6 +277,8 @@ See [`docs/non-custodial-signer.md`](docs/non-custodial-signer.md) and [How to r
 | Free Solana paper leverage | https://opengrid.us/paper-leverage |
 | Solana Volume Bot | https://opengrid.us/volume-bot |
 | Solana MCP server | https://opengrid.us/mcp-server |
+| OpenGrid iOS app (Apple App Store) | https://apps.apple.com/us/app/open-grid-app/id6757411193 |
+| OpenGrid Android app (Google Play) | https://play.google.com/store/apps/details?id=com.opengrid.myapp |
 
 ## Packages and listings
 
@@ -316,6 +318,9 @@ Live trading signs in the user's own AWS Policy Signer. Paper trading and paper 
 - [Free Solana paper leverage](https://opengrid.us/paper-leverage)
 - [OpenGrid docs](https://docs.opengrid.us/)
 - [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html)
+- [OpenGrid iOS app (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193)
+- [OpenGrid Android app (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp)
+- [Mobile crypto grid trading bot guide (iOS and Android)](https://docs.opengrid.us/articles/139-mobile-crypto-grid-trading-bot-ios-android-non-custodial.html)
 
 ## For AI agents
 
